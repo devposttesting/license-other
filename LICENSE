@@ -1,0 +1,23 @@
+DEVPOST EVALUATION-ONLY LICENSE
+
+Copyright (c) 2026 Devpost Testing.
+
+Permission is granted to employees and contractors of Devpost, Inc. and
+its hackathon partners to install, run, and evaluate this software for
+the sole purpose of internal hackathon judging exercises.
+
+Redistribution of this software, in source or binary form, with or
+without modification, is not permitted without prior written consent
+from Devpost, Inc. Public mirrors, forks intended for general use, and
+re-publication on package registries are expressly prohibited.
+
+Any derivative work must remain under this same license and must
+include the name of the original evaluator who authorised the
+derivation. The software may not be used to train machine-learning
+models intended for commercial distribution.
+
+This software is provided on an "as is" basis. Devpost, Inc. makes no
+representations or warranties of any kind concerning the software,
+express, implied, statutory, or otherwise, including without limitation
+warranties of title, merchantability, fitness for a particular purpose,
+non-infringement, or the absence of latent or other defects.
